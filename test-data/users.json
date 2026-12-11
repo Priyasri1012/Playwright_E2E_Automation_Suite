@@ -1,0 +1,49 @@
+{
+  "registeredUser": {
+    "name": "Test User",
+    "email": "test.user.12345@example.com",
+    "password": "Password123!"
+  },
+  "invalidUser": {
+    "email": "nonexistent.user@example.com",
+    "password": "wrongpassword"
+  },
+  "newUser": {
+    "name": "New Automation User",
+    "email": "new.auto.user.67890@example.com",
+    "password": "NewPass123!",
+    "title": "Mr",
+    "birthDate": "1",
+    "birthMonth": "January",
+    "birthYear": "1990",
+    "firstname": "New",
+    "lastname": "User",
+    "company": "Test Corp",
+    "address1": "123 Test Street",
+    "address2": "Apt 4B",
+    "country": "United States",
+    "state": "California",
+    "city": "San Francisco",
+    "zipcode": "94105",
+    "mobileNumber": "4155550123"
+  },
+  "searchKeywords": {
+    "valid": "tops",
+    "noResults": "xyznonexistentproduct123"
+  },
+  "categories": {
+    "women": "Women",
+    "men": "Men",
+    "kids": "Kids",
+    "dress": "Dress",
+    "tops": "Tops"
+  },
+  "brands": {
+    "polo": "Polo",
+    "hm": "H&M",
+    "madame": "Madame"
+  },
+  "expectedErrorMessage": "Your email or password is incorrect!",
+  "expectedSignupErrorMessage": "Email Address already exist!"
+}
+
