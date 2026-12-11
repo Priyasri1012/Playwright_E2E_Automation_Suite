@@ -41,10 +41,12 @@ Structuring test inputs in JSON files.
 ### Validation and Human Oversight
 
 AI-generated code was reviewed and validated rather than treated as
-production-ready by default. Particular attention was given to: -
-Verifying API response status codes, content types, and response
-bodies. - Checking locators against the website's current DOM. -
-Investigating failures caused by dynamic page content. - Reviewing test
+production-ready by default. Particular attention was given to: 
+-Verifying API response status codes, content types, and response
+bodies. 
+- Checking locators against the website's current DOM.
+- Investigating failures caused by dynamic page content.
+- Reviewing test
 behaviour across configured browsers.
 
 The website and its APIs may change over time. Locators, assertions, and
