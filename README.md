@@ -42,7 +42,7 @@ Structuring test inputs in JSON files.
 
 AI-generated code was reviewed and validated rather than treated as
 production-ready by default. Particular attention was given to: 
--Verifying API response status codes, content types, and response
+- Verifying API response status codes, content types, and response
 bodies. 
 - Checking locators against the website's current DOM.
 - Investigating failures caused by dynamic page content.
